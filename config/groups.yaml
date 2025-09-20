@@ -1,0 +1,81 @@
+office:
+  name: Office
+  entities:
+    - light.Office_Spotlights_Group_1
+    - light.Office_Spotlights_Group_2
+    - light.Office_Pendant_Lamps
+    - light.Office_Bra_Left
+    - light.Office_Bra_Right
+    - climate.Office_Floor_Heating
+    - climate.Office_Floor_Radiator
+
+living_room:
+  name: Living_Room
+  entities:
+    - light.Living_Room_Lustre
+    - light.Living_Room_Pendant_Lamps
+    - light.Living_Room_Spotlights_1
+    - light.Living_Room_Spotlights_2
+    - light.Living_Room_LED
+    - light.Living_Room_Extract
+    - climate.Living_Room_Floor_Heating
+    - climate.Living_Room_Radiator
+    - climate.Living_Room_Vent
+
+terrace:
+  name: Terrace
+  entities:
+    - light.Terrace
+
+hall_room:
+  name: Hall
+  entities:
+    - light.Hall_Wall
+    - light.Hall_Spotlight_Entrance
+    - light.Hall_Spotlight
+
+wc:
+  name: WC
+  entities:
+    - light.WC
+    - light.WC_Extract
+
+bedroom:
+  name: Bedroom
+  entities:
+    - light.Bedroom_Spotlight_1
+    - light.Bedroom_Spotlight_2
+    - light.Bedroom_Pendant_Lamps_Left
+    - light.Bedroom_Pendant_Lamps_Right
+    - light.Wardrobe_Spotlight
+    - light.Wardrobe_Bra
+    - light.Wardrobe_LED
+    - climate.Bedroom_Radiator
+    - climate.Bedroom_Vent
+
+children:
+  name: Children
+  entities:
+    - light.Children_Spotlight_Left
+    - light.Children_Spotlight_Right
+    - light.Children_Spotlight_Center
+    - light.Children_Bra_Left
+    - light.Children_Bra_Right
+    - light.Children_Pendant_Lamps
+    - climate.Child_Radiator
+
+bathroom:
+  name: Bathroom
+  entities:
+    - light.Bathroom_Spotlight_1
+    - light.Bathroom_Spotlight_2
+    - light.Bathroom_LED
+    - climate.Bath_Room_Floor_Heating
+    - climate.Bath_Room_Radiator
+
+stairs:
+  name: Stairs
+  entities:
+    - light.Stairs_Spotlight
+    - light.Stairs
+    - light.Stairs_LED
